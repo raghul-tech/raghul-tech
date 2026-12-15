@@ -1,73 +1,120 @@
-<h1 align="center">Hi, I'm Raghul 👋</h1>
-<p align="center">
-  <b>Developer • Open Source Contributor</b>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://buymeacoffee.com/raghultech">
-    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=raghul-tech&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/stars/raghul-tech?style=for-the-badge" alt="GitHub Stars" />
-</p>
+<img src="assets/header.svg" width="100%" alt="Raghul John, Full-Stack and Backend Engineer" />
 
----
+<br/>
 
-## 🚀 About Me
+<a href="mailto:raghul@gridmap.in"><img src="https://img.shields.io/badge/raghul%40gridmap.in-6D28D9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Work email: raghul@gridmap.in" /></a>
+<a href="mailto:raghultech.app@gmail.com"><img src="https://img.shields.io/badge/raghultech.app%40gmail.com-1E1B4B?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal email: raghultech.app@gmail.com" /></a>
+<a href="https://www.linkedin.com/in/raghuljohn/"><img src="https://img.shields.io/badge/LinkedIn-1E1B4B?style=for-the-badge&logo=linkedin&logoColor=white" alt="Raghul John on LinkedIn" /></a>
+<a href="https://discord.gg/HV52xFntYb"><img src="https://img.shields.io/badge/Discord-1E1B4B?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord community" /></a>
 
-- 👨‍💻 Developer passionate about building cross-platform desktop, mobile, and game applications.
-- 🛠️ Skilled in **Java, Python, Full-Stack Web Development, C++, C, SQL, JavaScript**.
-- 📦 Published open-source projects and libraries for the community.
-- 💡 Focused on creating efficient, user-friendly software.
+<br/>
 
----
+<img src="https://img.shields.io/github/stars/raghul-tech?style=flat-square&label=total%20stars&color=6D28D9&logo=github" alt="Total GitHub stars" />
+<img src="https://img.shields.io/github/followers/raghul-tech?style=flat-square&color=6D28D9&logo=github" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=raghul-tech&style=flat-square&color=6D28D9&label=profile%20views" alt="Profile views" />
 
-## 🌟 Skills
+</div>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal: Raghul John, backend and full-stack engineer, shipping" />
+</div>
 
----
+<br/>
 
-## 🛠️ Projects
+## 👋 Who Am I
 
-You can explore all my projects directly on each platform:  
+I'm **Raghul John** (**Raghul Tech**), a backend and full-stack engineer from India.
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-0078D6?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/search/publisher?name=Raghul-tech&hl=en-GB&gl=IN)
-[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itch-io&logoColor=white)](https://raghul-tech.itch.io/)
-[![SourceForge](https://img.shields.io/badge/SourceForge-F88C00?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/u/raghul-tech/profile)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghul-tech?tab=repositories)
-[![Maven Repository](https://img.shields.io/badge/Maven%20Repo-4E53B0?style=for-the-badge&logo=apache-maven&logoColor=white)](https://mvnrepository.com/artifact/io.github.raghul-tech)
-[![Sonatype Central](https://img.shields.io/badge/Sonatype%20Central-4E53B0?style=for-the-badge&logo=apache-maven&logoColor=white)](https://central.sonatype.com/search?namespace=io.github.raghul-tech)
+I'm a backend and full-stack engineer from India. I work across the whole stack, from database design and APIs to the frontend and production deployment, and I like owning a product from first idea to live users.
 
-> 💡 Visit the above platform links to view all projects, downloads, and detailed descriptions.
+Most of what I know came from building and shipping real software: web apps, desktop tools, a VS Code extension and Java libraries on Maven Central. I'm always working on the next one.
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 📫 Contact
+## 🚀 Shipped
 
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghultech.app@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-raghul--john--r-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghuljohn/)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HV52xFntYb)
+<img src="https://gridmap.in/icon-512.png" width="54" align="left" alt="GridMap logo" />
 
----
+### [GridMap](https://gridmap.in) &nbsp;`API` `Data` `Python`
+Wholesale Indian electricity market API. IEX DAM, GDAM, and RTM prices and volumes across 35 states and UTs, history back to 2012, sub-30 ms responses. **[Get API access →](https://gridmap.in)**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raghul-tech&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
+<br clear="left"/>
 
-<p align="center">
-  <i>“Code is like humor. When you have to explain it, it’s bad.”</i>
-</p>
+<img src="https://easy-file.in/favicon.ico" width="54" align="left" alt="EasyFile logo" />
+
+### [EasyFile](https://easy-file.in) &nbsp;`Web` `AWS` `Live`
+Free browser-based file utilities. Compress PDFs and images, convert formats, and resize files with zero sign-up. **[Try it now →](https://easy-file.in)**
+
+<br clear="left"/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🖥️ Apps I Built
+
+<img src="https://raw.githubusercontent.com/raghul-tech/NotepadXX/master/img/logo.png" width="54" align="left" alt="NotepadXX logo" />
+
+### [NotepadXX](https://github.com/raghul-tech/NotepadXX) &nbsp;`Java` `Microsoft Store` `4,000+ downloads`
+Fast code and text editor with Markdown preview, built-in terminal, linting, and custom themes.
+
+<br clear="left"/>
+
+<img src="https://raw.githubusercontent.com/raghul-tech/Elite-Calculator/main/img/300x300.png" width="54" align="left" alt="Elite Calculator logo" />
+
+### [Elite Calculator](https://github.com/raghul-tech/Elite-Calculator) &nbsp;`Windows` `Microsoft Store`
+Standard and scientific modes with custom themes and keyboard shortcuts.
+
+<br clear="left"/>
+
+<img src="https://raw.githubusercontent.com/raghul-tech/Snake-Feast/master/assets/snakelogo.png" width="54" align="left" alt="Snake Feast logo" />
+
+### [Snake Feast](https://github.com/raghul-tech/Snake-Feast) &nbsp;`JavaScript` `Web · Android · Desktop`
+Classic arcade snake built for web, desktop, and mobile.
+
+<br clear="left"/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🧩 Developer Tools
+
+<img src="https://raw.githubusercontent.com/raghul-tech/faah-terminal-alert/main/media/icon.png" width="54" align="left" alt="Faah Terminal Alert logo" />
+
+### [Faah Terminal Alert](https://github.com/raghul-tech/faah-terminal-alert) &nbsp;`VS Code Marketplace` `TypeScript`
+VS Code extension that makes terminal errors impossible to miss.
+
+<br clear="left"/>
+
+**📦 Java libraries on Maven Central**  
+[OpenLoom](https://github.com/raghul-tech/OpenLoom) · [SwingFX Markdown Preview](https://github.com/raghul-tech/SwingFX-Markdown-Preview) · [FileSentry](https://github.com/raghul-tech/FileSentry) · [all 6 on Maven →](https://central.sonatype.com/search?namespace=io.github.raghul-tech)
+
+**🤖 AI tooling**  
+[Multi-Agent SEO Blog Generator](https://github.com/raghul-tech/Multi-Agent-SEO-Blog-Generator) (`30+ stars`) — multi-agent pipeline that researches trends and writes SEO-ready articles with Gemini.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🧠 Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,nextjs,react,ts,js,postgres,redis,docker,aws,java,nginx,linux,git,github,html,css,vscode&perline=9" alt="Raghul John tech stack" />
+
+<sub>Django REST Framework · Celery · REST APIs · Time-Series Pipelines · Automated Testing · CI/CD</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📈 Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=raghul-tech&show_icons=true&hide_border=true&bg_color=07070F&title_color=F472B6&icon_color=22D3EE&text_color=C4B5FD&border_color=2A2150" alt="GitHub stats" />
+
+<br/><br/>
+
+<a href="https://raghul-tech.itch.io/"><img src="https://img.shields.io/badge/itch.io-1E1B4B?style=flat-square&logo=itch.io&logoColor=white" alt="Games on itch.io" /></a>
+<a href="https://sourceforge.net/u/raghul-tech/profile"><img src="https://img.shields.io/badge/SourceForge-1E1B4B?style=flat-square&logo=sourceforge&logoColor=white" alt="Projects on SourceForge" /></a>
+<a href="https://apps.microsoft.com/search/publisher?name=Raghul-tech&hl=en-GB&gl=IN"><img src="https://img.shields.io/badge/Microsoft%20Store-1E1B4B?style=flat-square&logo=microsoft&logoColor=white" alt="Apps on Microsoft Store" /></a>
+
+</div>
